@@ -1,0 +1,35 @@
+header {
+  height: 50px;
+  width: 100%;
+  margin-bottom: 20px;
+  background: linear-gradient(hotpink, skyblue);
+  h1 {
+    span {
+      color: aqua;
+      font-weight: bold;
+    }
+    .rings {
+      animation: shimer 5s linear 0s infinite alternate none;
+      color: blue;
+      transition: ease;
+    }
+  }
+}
+
+@keyframes shimer {
+  0% {
+    transform: translateY(20px);
+    color: aqua;
+  }
+  20% {
+    transform: translateY(20px);
+    color: bisque;
+  }
+  70% {
+    transform: translateY(-20px);
+    color: black;
+  }
+  100% {
+    transform: translateY(-20px);
+  }
+}

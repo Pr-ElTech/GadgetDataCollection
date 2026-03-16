@@ -1,0 +1,97 @@
+.cards {
+  width: 250px;
+  height: 350px;
+  box-sizing: border-box;
+  display: flex;
+  cursor: pointer;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: antiquewhite;
+  border-radius: 10px;
+  border: 5px solid blue;
+  transition: 0.3s;
+  transition: transform 0.3s;
+
+  .imageC {
+    width: 100%;
+    height: 40%;
+  }
+
+  h1 {
+    width: 100%;
+    height: 20%;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  button {
+    padding: 10px 10px;
+    background: red;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    box-shadow: 0px 8px 16px gray;
+    transition: all 0.3s ease;
+    animation: Btn 5s linear 0.5s infinite normal;
+  }
+  .remove {
+    padding: 5px 10px;
+    background: red;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .remove:hover {
+    box-shadow: 0px 8px 16px gray;
+    transition: all 0.3s ease;
+    animation: Btn 5s linear 0.5s infinite normal;
+  }
+}
+.cards:hover {
+  box-shadow: 0px 4px 8px blue;
+  transition: all 0.3s ease;
+  animation: Card 5s ease-in 0.5s infinite normal;
+}
+
+@keyframes Btn {
+  0% {
+    transform: rotateX(0);
+  }
+  20% {
+    transform: rotateX(30deg);
+  }
+  50% {
+    transform: rotateX(-40deg);
+  }
+  80% {
+    transform: rotateX(90deg);
+  }
+}
+@keyframes Card {
+  0% {
+    transform: translateY(0);
+  }
+  20% {
+    transform: translateY(30px);
+  }
+  50% {
+    transform: translateY(-30px);
+  }
+  80% {
+    transform: translateY(20px);
+  }
+}
