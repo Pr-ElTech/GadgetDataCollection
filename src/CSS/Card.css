@@ -45,11 +45,8 @@
     animation: Btn 5s linear 0.5s infinite normal;
   }
   .remove {
-    padding: 5px 10px;
-    background: red;
-    margin: 10px;
-    border-radius: 10px;
-    border: none;
+    width: 100%;
+    display: flex;
     font-family: "Times New Roman", Times, serif;
     font-weight: bold;
     cursor: pointer;

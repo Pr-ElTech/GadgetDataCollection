@@ -63,6 +63,11 @@ const Body = () => {
     setTimeout(() => setStatus(null), 2000);
   };
 
+  const handleDelete = (id) => {
+    const updateList = gadget.filter((e) => e.id !== id);
+    setItems(updateList);
+  };
+
   return (
     <section className="container">
       <div className="inputBar">
@@ -97,7 +102,7 @@ const Body = () => {
       ) : (
         <span className="CardHolder">
           {items.map((item) => (
-            <Card key={item.id} goods={item} />
+            <Card key={item.id} goods={item} deleteBtn={handleDelete} />
           ))}
         </span>
       )}

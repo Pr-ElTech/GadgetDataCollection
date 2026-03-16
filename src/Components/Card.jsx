@@ -1,10 +1,13 @@
 import React from "react";
 import "../CSS/Card.css";
+import { FiMinusCircle } from "react-icons/fi";
 
-const Card = ({ goods }) => {
+const Card = ({ goods, deleteBtn }) => {
   return (
     <section className="cards">
-      <button className="remove">-</button>
+      <span onClick={deleteBtn} className="remove">
+        <FiMinusCircle />
+      </span>
       <img className="imageC" src="" alt="" />
       <h1>{goods.Name}</h1>
       <h1>{goods.Price}</h1>
